@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 value1 = int(input("Enter your first number: "))
 
 value2 = int(input("Enter your first number: "))
